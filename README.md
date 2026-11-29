@@ -10,7 +10,7 @@
 
 # ROS2 Web Teleop
 
-<img src="img/ROS2_WEB_TELEOP_DEMO.gif" width="1000" alt="デモ動画">
+<img src="img/ROS2_WEB_TELEOP_DEMO.gif" width="1000" alt="DemoMovie">
 
 A ROS 2 web-based teleoperation package for controlling robots from a smartphone via a virtual joystick and WebSocket.
 

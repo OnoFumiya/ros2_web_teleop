@@ -10,8 +10,9 @@
 
 # ROS2 Web Teleop
 
-仮想ジョイスティックとWebSocketを介して、スマートフォンからロボットを制御するための、ROS 2 対応のWebベース遠隔操作パッケージ。
+<img src="img/ROS2_WEB_TELEOP_DEMO.gif" width="1000" alt="デモ動画">
 
+仮想ジョイスティックとWebSocketを介して、スマートフォンからロボットを制御するための、ROS 2 対応のWebベース遠隔操作パッケージ。
 
 <!-- Table of Contents -->
 <details>
